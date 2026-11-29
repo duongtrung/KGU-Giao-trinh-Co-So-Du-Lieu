@@ -4,7 +4,7 @@ Học liệu đi kèm **Giáo trình Cơ sở dữ liệu**, Trường Đại h�
 
 **Mới học PostgreSQL?** Bắt đầu bằng [notebook nhập môn của Chương 4](chuong-04-sql/00-nhap-mon-postgresql/00-huong-dan-postgresql.ipynb). Bạn có thể xem trước bảng kết quả và biểu đồ đã lưu, rồi chạy lại từng ô trên máy. Notebook tự tạo ba bảng tạm trong phiên kết nối và độc lập với các tệp nạp dữ liệu dưới đây. [Hướng dẫn cài đặt cho Windows, macOS và Linux](chuong-04-sql/00-nhap-mon-postgresql/README.md)
 
-**Đang đọc giáo trình?** [Tra 73 khối mã theo trang của bản v5](DOI-CHIEU-GIAO-TRINH.md) hoặc [tìm vị trí mới của 26 tên tệp SQL trong bộ thực hành ban đầu](TRA-TEN-TEP.md).
+**Đang đọc giáo trình?** [Tra khối mã theo trang của giáo trình](DOI-CHIEU-GIAO-TRINH.md) hoặc [tìm vị trí mới của các tên tệp SQL trong bộ thực hành ban đầu](TRA-TEN-TEP.md).
 
 ## Tìm bài theo chương
 
