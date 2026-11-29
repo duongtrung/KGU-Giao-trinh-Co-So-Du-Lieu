@@ -1,6 +1,6 @@
 # Cơ sở dữ liệu · Thực hành PostgreSQL
 
-Học liệu đi kèm **Giáo trình Cơ sở dữ liệu**, Trường Đại học Kiên Giang, học phần **G26180**, bản v5. Mỗi chương có bảng hướng dẫn tra theo mục, tiểu mục, số ví dụ hoặc bài tập của giáo trình. Dữ liệu mô phỏng và câu lệnh đều có trong kho.
+Học liệu đi kèm **Giáo trình Cơ sở dữ liệu**, Trường Đại học Kiên Giang, học phần **G26180**. Mỗi chương có bảng hướng dẫn tra theo mục, tiểu mục, số ví dụ hoặc bài tập của giáo trình. Dữ liệu mô phỏng và câu lệnh đều có trong kho.
 
 **Tác giả giáo trình** · TS. Dương Trung Nghĩa (chủ biên), ThS. Châu Ngọc Nhung, ThS. Đào Thị Phấn và ThS. Võ Hoàng Nhân.
 
