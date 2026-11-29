@@ -1,0 +1,22 @@
+services:
+  db:
+    image: pgvector/pgvector:0.8.2-pg17
+    environment:
+      POSTGRES_DB: kgu_sql
+      POSTGRES_USER: kgu
+      POSTGRES_PASSWORD: "${POSTGRES_PASSWORD:?Hay dat POSTGRES_PASSWORD trong .env hoac terminal}"
+    ports:
+      - "127.0.0.1:${PGPORT_HOST:-5432}:5432"
+    volumes:
+      - kgu_pg17:/var/lib/postgresql/data
+      - .:/hoc-lieu:ro
+    working_dir: /hoc-lieu
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "kgu", "-d", "kgu_sql"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+      start_period: 10s
+
+volumes:
+  kgu_pg17:
