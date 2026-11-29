@@ -2,6 +2,8 @@
 
 Học liệu đi kèm **Giáo trình Cơ sở dữ liệu**, Trường Đại học Kiên Giang, học phần **G26180**, bản v5. Mỗi chương có bảng hướng dẫn tra theo mục, tiểu mục, số ví dụ hoặc bài tập của giáo trình. Dữ liệu mô phỏng và câu lệnh đều có trong kho.
 
+**Tác giả giáo trình** · TS. Dương Trung Nghĩa (chủ biên), ThS. Châu Ngọc Nhung, ThS. Đào Thị Phấn và ThS. Võ Hoàng Nhân.
+
 **Mới học PostgreSQL?** Bắt đầu bằng [notebook nhập môn của Chương 4](chuong-04-sql/00-nhap-mon-postgresql/00-huong-dan-postgresql.ipynb). Bạn có thể xem trước bảng kết quả và biểu đồ đã lưu, rồi chạy lại từng ô trên máy. Notebook tự tạo ba bảng tạm trong phiên kết nối và độc lập với các tệp nạp dữ liệu dưới đây. [Hướng dẫn cài đặt cho Windows, macOS và Linux](chuong-04-sql/00-nhap-mon-postgresql/README.md)
 
 **Đang đọc giáo trình?** [Tra khối mã theo trang của giáo trình](DOI-CHIEU-GIAO-TRINH.md) hoặc [tìm vị trí mới của các tên tệp SQL trong bộ thực hành ban đầu](TRA-TEN-TEP.md).
@@ -51,4 +53,3 @@ Sau khi nạp, bạn có thể thay đường dẫn sau `-f` bằng tệp SQL c�
 
 Học liệu đã được chạy trên PostgreSQL 17.12 với pgvector 0.8.0 cho phần vectơ. Cấu hình Docker đi kèm chọn PostgreSQL 17 và pgvector 0.8.2. Bài nhập môn và các chương 1–5 chỉ cần PostgreSQL. [Cấu hình Docker](compose.yaml) · [Phụ thuộc của notebook](requirements-notebook.txt)
 
-**Tác giả giáo trình** · TS. Dương Trung Nghĩa (chủ biên), ThS. Châu Ngọc Nhung, ThS. Đào Thị Phấn và ThS. Võ Hoàng Nhân.
